@@ -12,3 +12,4 @@ By completing this project I will have demonstrated my ability to:
 - Use git and GitHub to track and publish my work
 
 I have obtained the recipes, the ingredients, steps and images from [allrecipes.com](https://www.allrecipes.com/). Descriptions were written on my own.
+Live: https://ptd13.github.io/odin-recipes/
